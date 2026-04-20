@@ -2,7 +2,6 @@
 # mas encontrei um dataset no site https://www.nytimes.com/interactive/2017/09/14/science/cassini-saturn-images.html
 # e nesse site pude encontrar a foto de um lago de metano no planeta Tita, nessa foto tem ramos de um lago que podem simular bem um contorno
 
-
 import cv2
 import numpy as np
 import math # Para uso do pi preciso e exp, ou sin ou cos

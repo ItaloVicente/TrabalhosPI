@@ -101,8 +101,7 @@ for y in range(altura):
             pixel = img_a_cinza[y, x]
             img_d_linhas_pares[y, x] = pixel
 
-# Item e, a logica vai ser semelhante a do item, mas agora vamos pegar as colunas pares (Ou seja x%2 = 0),
-# usando a formula com a altura, que seria: y_origem = (altura - 1) - y_destino
+# Item e. A logica usa uma formula de inversao espacial semelhante a do item anterior, mas em vez de inverter horizontalmente, agora vamos inverter a posicao do pixel verticalmente (eixo Y), pegando a metade de cima da imagem e espelhando para a metade de baixo.
 
 img_e_espelho_topdown = np.zeros((altura, largura), dtype=np.uint8)
 
